@@ -1,0 +1,65 @@
+#include <stdio.h> 
+int main()  
+{ 
+    int player1Move, player2Move; 
+    printf("Welcome to Rock, Paper, Scissors!\n"); 
+         // Player 1's move 
+    printf("Player 1, enter your move (0 for Rock, 1 for Paper, 2 for Scissors): "); 
+    scanf("%d", &player1Move); 
+    if (player1Move < 0 || player1Move > 2)  
+    { 
+        printf("Invalid move for Player 1. Please enter 0, 1, or 2.\n"); 
+        return 1; 
+    } 
+        // Player 2's move 
+    printf("Player 2, enter your move (0 for Rock, 1 for Paper, 2 for Scissors): "); 
+    scanf("%d", &player2Move); 
+    if (player2Move < 0 || player2Move > 2)  
+    { 
+        printf("Invalid move for Player 2. Please enter 0, 1, or 2.\n"); 
+        return 1; 
+    } 
+        // Display moves 
+    printf("Player 1's move: "); 
+    switch (player1Move)  
+    { 
+        case 0: 
+            printf("Rock\n"); 
+            break; 
+        case 1: 
+            printf("Paper\n"); 
+            break; 
+        case 2: 
+            printf("Scissors\n"); 
+            break; 
+    } 
+    printf("Player 2's move: "); 
+    switch (player2Move)  
+   { 
+        case 0: 
+            printf("Rock\n"); 
+            break; 
+        case 1: 
+            printf("Paper\n"); 
+            break; 
+        case 2: 
+            printf("Scissors\n"); 
+            break; 
+    } 
+      // Determine the winner 
+    if (player1Move == player2Move) 
+   {  
+       printf("It's a tie!\n"); 
+    }  
+else if ((player1Move == 0 && player2Move == 2) || 
+         (player1Move == 1 && player2Move == 0) || 
+          (player1Move == 2 && player2Move == 1))  
+   { 
+        printf("Player 1 wins!\n"); 
+    }  
+    else  
+   { 
+        printf("Player 2 wins!\n"); 
+    } 
+    return 0; 
+} 
